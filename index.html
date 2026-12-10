@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Server administratori va dasturchi shaxsiy portfoliosi">
+  <title>Nematov Dev — Server Administratori va Dasturchi</title>
+
+  <!-- Shrift: Poppins (Google Fonts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Ikonkalar: FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Bizning uslublar -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Fon: zarrachalar va yorug'lik dog'lari ===== -->
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="blob blob-1" aria-hidden="true"></div>
+  <div class="blob blob-2" aria-hidden="true"></div>
+
+  <!-- ===== Header / Navigatsiya ===== -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#hero" class="logo">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span>Nematov<span class="accent">Dev</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Asosiy menyu">
+        <a href="#about" class="nav-link">Men haqimda</a>
+        <a href="#skills" class="nav-link">Ko'nikmalar</a>
+        <a href="#contact" class="nav-link">Aloqa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero (bosh qism) ===== -->
+    <section class="hero" id="hero">
+      <div class="container hero-inner">
+        <p class="badge reveal">
+          <i class="fa-solid fa-circle" aria-hidden="true"></i>
+          Ish uchun ochiq
+        </p>
+
+        <p class="hero-intro reveal">Salom, men <strong>Mirzohid Nematov</strong> 👋</p>
+
+        <h1 class="hero-title reveal">
+          Server Administratori va
+          <span class="gradient-text">Dasturchi</span>
+        </h1>
+
+        <p class="hero-text reveal">
+          Linux tizimlarini sozlash, xavfsizlik va avtomatlashtirish bilan shug'ullanaman.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#contact" class="btn btn-primary">
+            Bog'lanish
+            <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+          </a>
+          <a href="#skills" class="btn btn-ghost">
+            <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+            Ko'nikmalarim
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Men haqimda ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">Men <span class="gradient-text">haqimda</span></h2>
+        <div class="glass about-card reveal">
+          <div class="about-icon">
+            <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+          </div>
+          <div>
+            <p class="about-text">
+              Men server infratuzilmasi, Linux buyruqlari va tizim monitoringi bo'yicha
+              amaliy tajribaga egaman.
+            </p>
+            <p class="about-text muted">
+              Kundalik ishim — serverni toza va xavfsiz ushlab turish, jarayonlarni
+              avtomatlashtirish va muammolarni tez topib tuzatish. Bash skriptlar,
+              Docker konteynerlari va Telegram botlar yozaman.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Ko'nikmalar ===== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal">Ko'<span class="gradient-text">nikmalar</span></h2>
+        <p class="section-sub reveal">Har kuni ishlatadigan vositalarim</p>
+
+        <div class="grid skills-grid">
+          <article class="glass card skill-card reveal">
+            <i class="fa-brands fa-linux skill-icon" aria-hidden="true"></i>
+            <h3>Linux</h3>
+            <p>Ubuntu, Debian, CentOS sozlash va boshqarish</p>
+          </article>
+
+          <article class="glass card skill-card reveal">
+            <i class="fa-solid fa-terminal skill-icon" aria-hidden="true"></i>
+            <h3>Bash</h3>
+            <p>Skriptlar, cron vazifalari, avtomatlashtirish</p>
+          </article>
+
+          <article class="glass card skill-card reveal">
+            <i class="fa-brands fa-docker skill-icon" aria-hidden="true"></i>
+            <h3>Docker</h3>
+            <p>Konteynerlar, Docker Compose, image yig'ish</p>
+          </article>
+
+          <article class="glass card skill-card reveal">
+            <i class="fa-brands fa-git-alt skill-icon" aria-hidden="true"></i>
+            <h3>Git</h3>
+            <p>Versiya nazorati, branch va GitHub bilan ishlash</p>
+          </article>
+
+          <article class="glass card skill-card reveal">
+            <i class="fa-solid fa-chart-line skill-icon" aria-hidden="true"></i>
+            <h3>Server Monitoring</h3>
+            <p>CPU, RAM, disk va loglarni kuzatish</p>
+          </article>
+
+          <article class="glass card skill-card reveal">
+            <i class="fa-solid fa-window-maximize skill-icon" aria-hidden="true"></i>
+            <h3>Web Terminal</h3>
+            <p>Brauzer orqali xavfsiz SSH va terminal</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Aloqa ===== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title reveal"><span class="gradient-text">Aloqa</span></h2>
+        <p class="section-sub reveal">Savolingiz bormi? Yozing, javob beraman.</p>
+
+        <div class="contact-list">
+          <a class="glass contact-btn reveal" href="https://t.me/blmaymiz" target="_blank" rel="noopener">
+            <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+            <span>
+              <small>Telegram</small>
+              @blmaymiz
+            </span>
+          </a>
+
+          <a class="glass contact-btn reveal" href="mailto:nematovm201@gmail.com">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            <span>
+              <small>Email</small>
+              nematovm201@gmail.com
+            </span>
+          </a>
+
+          <a class="glass contact-btn reveal" href="https://github.com/mirzohid0022" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+            <span>
+              <small>GitHub</small>
+              github.com/mirzohid0022
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Nematov Dev · Mirzohid Nematov. <span class="muted">Linux, Docker va ☕ bilan yasalgan.</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
